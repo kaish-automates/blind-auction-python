@@ -1,0 +1,4 @@
+This beginner level python project is a blind auction program where user enters their name and bid amount and passes device to other user to do the same and at the end the program tells the person who wins with the highest bid amount.
+The program is bulid with the learning and application of dictionaries, for and while loops, if/else/elif statements along with data types and print and input functions in python.
+As soon as user enters the name and bid amount the python clears the screen so that another user doesn't see the previous entry.
+Try it by yourself, copy the code from main.py and art.py and run in your python terminals.
